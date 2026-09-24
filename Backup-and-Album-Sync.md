@@ -20,7 +20,11 @@ When iOS or iPadOS grants limited access, only selected library items can be bac
 
 ## Mac folder backup
 
-The Mac app can also watch user-selected folders. Add folders in the Backup Settings tab, renew access when macOS requests it, and start or stop synchronization there.
+The Mac app can also watch user-selected folders. The first **Add Folder** click opens Full Disk
+Access settings. Grant access, return to Encrypted Memories, and click **Add Folder** again to
+choose the folder. The app stores a security-scoped bookmark for that selection. Renew access when
+macOS requests it. An unreadable folder or subtree stops the pass and appears as an error instead of
+being treated as empty.
 
 Manual Mac photo or folder uploads are separate from continuous backup, but they use the same upload queue and duplicate protections.
 
